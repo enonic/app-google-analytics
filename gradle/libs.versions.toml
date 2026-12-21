@@ -1,6 +1,6 @@
 [versions]
 google-analytics-data = "0.117.0"
-google-api-client = "2.9.3"
+google-api-client = "2.9.4"
 google-auth-library-oauth2-http = "1.61.0"
 thymeleaf = "3.0.1"
 enonic-lib-statics = "3.1.0"
